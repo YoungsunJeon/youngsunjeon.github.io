@@ -16,7 +16,7 @@ endobj
 <</Type/Font/Subtype/Type1/BaseFont/Helvetica-Oblique/Encoding/WinAnsiEncoding>>
 endobj
 6 0 obj
-<</Length 7504>>
+<</Length 7538>>
 stream
 BT 0.13 0.15 0.18 rg /Fb 23 Tf 1 0 0 1 54 771.89 Tm (Youngsun Jeon) Tj ET
 BT 0.36 0.4 0.46 rg /Fr 9.5 Tf 1 0 0 1 471.07 771.89 Tm (Curriculum Vitae) Tj ET
@@ -68,36 +68,37 @@ BT 0.07 0.38 0.64 rg /Fb 11.5 Tf 1 0 0 1 54 321.89 Tm (Technical Skills) Tj ET
 q 0.82 0.85 0.89 RG .7 w 54 316.39 m 541.28 316.39 l S Q
 BT 0.13 0.15 0.18 rg /Fb 9.5 Tf 1 0 0 1 54 299.53 Tm (Simulation) Tj ET
 BT 0.13 0.15 0.18 rg /Fr 9.5 Tf 1 0 0 1 164.41 299.53 Tm (Full-wave electromagnetic simulation and optical-response analysis of nanostructures) Tj ET
-BT 0.13 0.15 0.18 rg /Fr 9.5 Tf 1 0 0 1 164.41 286.13 Tm (and metasurfaces) Tj ET
-BT 0.36 0.4 0.46 rg /Fb 9 Tf 1 0 0 1 164.41 269.27 Tm (Tools) Tj ET
-BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 166.26 256.67 Tm (\225) Tj ET
-BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 174.41 256.67 Tm (Rigorous coupled-wave analysis \(RCWA\)) Tj ET
-BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 166.26 244.07 Tm (\225) Tj ET
-BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 174.41 244.07 Tm (Finite-difference time-domain \(FDTD\)) Tj ET
-BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 166.26 231.47 Tm (\225) Tj ET
-BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 174.41 231.47 Tm (COMSOL Multiphysics) Tj ET
-BT 0.13 0.15 0.18 rg /Fb 9.5 Tf 1 0 0 1 54 214.33 Tm (Nanofabrication) Tj ET
-BT 0.13 0.15 0.18 rg /Fr 9.5 Tf 1 0 0 1 164.41 214.33 Tm (End-to-end fabrication of nanostructures and metasurfaces, from lithographic patterning) Tj ET
-BT 0.13 0.15 0.18 rg /Fr 9.5 Tf 1 0 0 1 164.41 200.93 Tm (to thin-film deposition, etching and nanoimprint replication) Tj ET
-BT 0.36 0.4 0.46 rg /Fb 9 Tf 1 0 0 1 164.41 184.07 Tm (Tools) Tj ET
-BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 166.26 171.47 Tm (\225) Tj ET
-BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 174.41 171.47 Tm (Electron-beam lithography \(ELS-7000/7800, Elionix\)) Tj ET
-BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 166.26 158.87 Tm (\225) Tj ET
-BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 174.41 158.87 Tm (High-speed electron-beam lithography \(ELS-BODEN, Elionix; Voyager, Raith\)) Tj ET
-BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 166.26 146.27 Tm (\225) Tj ET
-BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 174.41 146.27 Tm (Two-photon lithography \(Quantum X shape, Nanoscribe GmbH\)) Tj ET
-BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 166.26 133.67 Tm (\225) Tj ET
-BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 174.41 133.67 Tm (Maskless aligner \(MLA150, Heidelberg Instruments\)) Tj ET
-BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 166.26 121.07 Tm (\225) Tj ET
-BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 174.41 121.07 Tm (Thermal/UV imprinter \(Nanotool-C800, HUNET PLUS\)) Tj ET
-BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 166.26 108.47 Tm (\225) Tj ET
-BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 174.41 108.47 Tm (Plasma-enhanced atomic layer deposition \(Nexus Plaminar\231 Series, NexusBe\)) Tj ET
-BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 166.26 95.87 Tm (\225) Tj ET
-BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 174.41 95.87 Tm (Plasma-enhanced chemical vapor deposition \(HiDep-SC, BMR Technology\)) Tj ET
-BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 166.26 83.27 Tm (\225) Tj ET
-BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 174.41 83.27 Tm (Electron-beam evaporator \(KVE-ENS4004/4004L, KVT\)) Tj ET
-BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 166.26 70.67 Tm (\225) Tj ET
-BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 174.41 70.67 Tm (Inductively coupled plasma reactive ion etcher \(NeoS-MAXIS200, Gigalane\)) Tj ET
+BT 0.36 0.4 0.46 rg /Fb 9 Tf 1 0 0 1 164.41 282.67 Tm (Tools) Tj ET
+BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 166.26 270.07 Tm (\225) Tj ET
+BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 174.41 270.07 Tm (Rigorous coupled-wave analysis \(RCWA\)) Tj ET
+BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 166.26 257.47 Tm (\225) Tj ET
+BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 174.41 257.47 Tm (Finite-difference time-domain \(FDTD\)) Tj ET
+BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 166.26 244.87 Tm (\225) Tj ET
+BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 174.41 244.87 Tm (COMSOL Multiphysics) Tj ET
+BT 0.13 0.15 0.18 rg /Fb 9.5 Tf 1 0 0 1 54 227.73 Tm (Nanofabrication) Tj ET
+BT 0.13 0.15 0.18 rg /Fr 9.5 Tf 1 0 0 1 164.41 227.73 Tm (Fabrication of metasurfaces, from thin-film deposition to lithography, etching and) Tj ET
+BT 0.13 0.15 0.18 rg /Fr 9.5 Tf 1 0 0 1 164.41 214.33 Tm (nanoimprint) Tj ET
+BT 0.36 0.4 0.46 rg /Fb 9 Tf 1 0 0 1 164.41 197.47 Tm (Tools) Tj ET
+BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 166.26 184.87 Tm (\225) Tj ET
+BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 174.41 184.87 Tm (Electron-beam lithography \(ELS-7000/7800, Elionix\)) Tj ET
+BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 166.26 172.27 Tm (\225) Tj ET
+BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 174.41 172.27 Tm (High-speed electron-beam lithography \(ELS-BODEN, Elionix; Voyager, Raith\)) Tj ET
+BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 166.26 159.67 Tm (\225) Tj ET
+BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 174.41 159.67 Tm (Two-photon lithography \(Quantum X shape, Nanoscribe GmbH\)) Tj ET
+BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 166.26 147.07 Tm (\225) Tj ET
+BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 174.41 147.07 Tm (Maskless aligner \(MLA150, Heidelberg Instruments\)) Tj ET
+BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 166.26 134.47 Tm (\225) Tj ET
+BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 174.41 134.47 Tm (Thermal/UV imprinter \(Nanotool-C800, HUNET PLUS\)) Tj ET
+BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 166.26 121.87 Tm (\225) Tj ET
+BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 174.41 121.87 Tm (Plasma-enhanced atomic layer deposition \(Nexus Plaminar\231 Series, NexusBe\)) Tj ET
+BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 166.26 109.27 Tm (\225) Tj ET
+BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 174.41 109.27 Tm (Plasma-enhanced chemical vapor deposition \(HiDep-SC, BMR Technology\)) Tj ET
+BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 166.26 96.67 Tm (\225) Tj ET
+BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 174.41 96.67 Tm (Electron-beam evaporator \(KVE-ENS4004/4004L, KVT\)) Tj ET
+BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 166.26 84.07 Tm (\225) Tj ET
+BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 174.41 84.07 Tm (Inductively coupled plasma reactive ion etcher \(NeoS-MAXIS200, Gigalane\)) Tj ET
+BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 166.26 71.47 Tm (\225) Tj ET
+BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 174.41 71.47 Tm (Dry etcher \(DRM85DD, Tokyo Electron\)) Tj ET
 BT 0.36 0.4 0.46 rg /Fr 8 Tf 1 0 0 1 54 36 Tm (Youngsun Jeon \267 Curriculum Vitae \267 Updated December 2026) Tj ET
 BT 0.36 0.4 0.46 rg /Fr 8 Tf 1 0 0 1 525.71 36 Tm (1 / 5) Tj ET
 endstream
@@ -118,162 +119,160 @@ endobj
 <</Type/Page/Parent 2 0 R/MediaBox[0 0 595.28 841.89]/Resources <</Font<</Fr 3 0 R/Fb 4 0 R/Fi 5 0 R>>>>/Contents 6 0 R/Annots[7 0 R 8 0 R 9 0 R 10 0 R]>>
 endobj
 12 0 obj
-<</Length 9896>>
+<</Length 9730>>
 stream
-BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 166.26 781.07 Tm (\225) Tj ET
-BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 174.41 781.07 Tm (Dry etcher \(DRM85DD, Tokyo Electron\)) Tj ET
-BT 0.13 0.15 0.18 rg /Fb 9.5 Tf 1 0 0 1 54 763.93 Tm (Analysis) Tj ET
-BT 0.13 0.15 0.18 rg /Fr 9.5 Tf 1 0 0 1 164.41 763.93 Tm (Structural and optical characterization of fabricated nanostructures, covering surface) Tj ET
-BT 0.13 0.15 0.18 rg /Fr 9.5 Tf 1 0 0 1 164.41 750.53 Tm (morphology, thin-film properties and spectral response) Tj ET
-BT 0.36 0.4 0.46 rg /Fb 9 Tf 1 0 0 1 164.41 733.67 Tm (Tools) Tj ET
-BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 166.26 721.07 Tm (\225) Tj ET
-BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 174.41 721.07 Tm (Scanning electron microscopy \(Regulus 8100, Hitachi\)) Tj ET
-BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 166.26 708.47 Tm (\225) Tj ET
-BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 174.41 708.47 Tm (Atomic force microscopy \(XE7, Park Systems\)) Tj ET
-BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 166.26 695.87 Tm (\225) Tj ET
-BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 174.41 695.87 Tm (Optical microscopy \(MX63, Olympus\)) Tj ET
-BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 166.26 683.27 Tm (\225) Tj ET
-BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 174.41 683.27 Tm (Spectroscopic ellipsometry \(M-2000D, J.A. Woollam\)) Tj ET
-BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 166.26 670.67 Tm (\225) Tj ET
-BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 174.41 670.67 Tm (Fourier-transform infrared spectroscopy \(VERTEX 70, Bruker\)) Tj ET
-BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 166.26 658.07 Tm (\225) Tj ET
-BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 174.41 658.07 Tm (Spectrometer \(iHR 320, HORIBA\)) Tj ET
-BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 166.26 645.47 Tm (\225) Tj ET
-BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 174.41 645.47 Tm (Supercontinuum laser \(SuperK FIANIUM FIU-15, NKT Photonics\)) Tj ET
-BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 166.26 632.87 Tm (\225) Tj ET
-BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 174.41 632.87 Tm (Contact angle analyzer \(SmartDrop, FEMTOBIOMED\)) Tj ET
-BT 0.07 0.38 0.64 rg /Fb 11.5 Tf 1 0 0 1 54 601.09 Tm (Publications) Tj ET
-q 0.82 0.85 0.89 RG .7 w 54 595.59 m 541.28 595.59 l S Q
-BT 0.36 0.4 0.46 rg /Fr 8.5 Tf 1 0 0 1 54 579.91 Tm (* Equal first authorship. Journal metrics follow the ) Tj ET
-BT 0.03 0.37 0.65 rg /Fr 8.5 Tf 1 0 0 1 242.49 579.91 Tm (POSTECH lab listing) Tj ET
-BT 0.36 0.4 0.46 rg /Fr 8.5 Tf 1 0 0 1 321.37 579.91 Tm (. JCR percentages indicate top thresholds by subject) Tj ET
-BT 0.36 0.4 0.46 rg /Fr 8.5 Tf 1 0 0 1 54 568.31 Tm (category.) Tj ET
-BT 0.36 0.4 0.46 rg /Fb 9.5 Tf 1 0 0 1 54 549.89 Tm (In press) Tj ET
-BT 0.36 0.4 0.46 rg /Fr 9 Tf 1 0 0 1 58.49 532.83 Tm (23.) Tj ET
-BT 0.13 0.15 0.18 rg /Fb 9.5 Tf 1 0 0 1 78 532.83 Tm (Polarization-decoupled metalens for imaging and Shack-Hartmann wavefront sensing) Tj ET
-BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 78 520.57 Tm (Le Dai*, Xiaotong Li*, ) Tj ET
-BT 0.13 0.15 0.18 rg /Fb 9 Tf 1 0 0 1 166.05 520.57 Tm (Youngsun Jeon) Tj ET
-BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 233.56 520.57 Tm (*, Shiqi Hu, Junwoo Yeom, Harit Keawmuang and Junsuk Rho) Tj ET
-BT 0.13 0.15 0.18 rg /Fi 9 Tf 1 0 0 1 78 508.57 Tm (Advanced Functional Materials) Tj ET
-BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 201.05 508.57 Tm ( \(In press\)) Tj ET
-BT 0.6 0.27 0.17 rg /Fr 8.5 Tf 1 0 0 1 241.56 508.57 Tm ( [IF: 19.9] \(JCR top 5%\)) Tj ET
-BT 0.36 0.4 0.46 rg /Fr 8.5 Tf 1 0 0 1 78 497.01 Tm (Lab listing \267 Publisher link pending) Tj ET
-BT 0.36 0.4 0.46 rg /Fb 9.5 Tf 1 0 0 1 54 474.19 Tm (2026) Tj ET
-BT 0.36 0.4 0.46 rg /Fr 9 Tf 1 0 0 1 58.49 457.13 Tm (22.) Tj ET
-BT 0.13 0.15 0.18 rg /Fb 9.5 Tf 1 0 0 1 78 457.13 Tm (Single-shot four-dimensional light-field imaging with a monolithic broadband achromatic metalens) Tj ET
-BT 0.13 0.15 0.18 rg /Fb 9.5 Tf 1 0 0 1 78 444.33 Tm (array) Tj ET
-BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 78 432.07 Tm (Cherry Park*, ) Tj ET
-BT 0.13 0.15 0.18 rg /Fb 9 Tf 1 0 0 1 134.51 432.07 Tm (Youngsun Jeon) Tj ET
-BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 202.02 432.07 Tm (*, Eunsue Choi, Seung-Hwan Baek and Junsuk Rho) Tj ET
-BT 0.13 0.15 0.18 rg /Fi 9 Tf 1 0 0 1 78 420.07 Tm (Nature Nanotechnology) Tj ET
-BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 172.55 420.07 Tm (, Vol. 22 \(2027\)) Tj ET
-BT 0.36 0.4 0.46 rg /Fr 8.5 Tf 1 0 0 1 234.08 420.07 Tm ( \267 Online 2026 \267 Volume per POSTECH listing) Tj ET
-BT 0.6 0.27 0.17 rg /Fr 8.5 Tf 1 0 0 1 405.09 420.07 Tm ( [IF: 37.5] \(JCR top 1%\)) Tj ET
-BT 0.36 0.4 0.46 rg /Fr 8.5 Tf 1 0 0 1 78 408.51 Tm (DOI ) Tj ET
-BT 0.03 0.37 0.65 rg /Fr 8.5 Tf 1 0 0 1 95.48 408.51 Tm (10.1038/s41565-026-02346-3) Tj ET
-BT 0.36 0.4 0.46 rg /Fr 9 Tf 1 0 0 1 58.49 389.63 Tm (21.) Tj ET
-BT 0.13 0.15 0.18 rg /Fb 9.5 Tf 1 0 0 1 78 389.63 Tm (Nano-negative-template manufacturing for scalable hybrid meta-optical systems) Tj ET
-BT 0.13 0.15 0.18 rg /Fb 9 Tf 1 0 0 1 78 377.37 Tm (Youngsun Jeon) Tj ET
-BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 145.51 377.37 Tm (*, Cherry Park*, Junhwa Seong*, Dohyun Kang, Seokwoo Kim and Junsuk Rho) Tj ET
-BT 0.13 0.15 0.18 rg /Fi 9 Tf 1 0 0 1 78 365.37 Tm (Advanced Science) Tj ET
-BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 152.54 365.37 Tm (, Vol. 14, e79144 \(2027\)) Tj ET
-BT 0.36 0.4 0.46 rg /Fr 8.5 Tf 1 0 0 1 249.1 365.37 Tm ( \267 Online 2026 \267 Volume per POSTECH listing) Tj ET
-BT 0.6 0.27 0.17 rg /Fr 8.5 Tf 1 0 0 1 420.11 365.37 Tm ( [IF: 14.1] \(JCR top 10%\)) Tj ET
-BT 0.36 0.4 0.46 rg /Fr 8.5 Tf 1 0 0 1 78 353.81 Tm (DOI ) Tj ET
-BT 0.03 0.37 0.65 rg /Fr 8.5 Tf 1 0 0 1 95.48 353.81 Tm (10.1002/advs.79144) Tj ET
-BT 0.36 0.4 0.46 rg /Fr 9 Tf 1 0 0 1 58.49 334.93 Tm (20.) Tj ET
-BT 0.13 0.15 0.18 rg /Fb 9.5 Tf 1 0 0 1 78 334.93 Tm (Compact single-shot incoherent edge detection with a polarization-multiplexed metalens) Tj ET
-BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 78 322.67 Tm (Weiyan Li*, Xiaotong Li*, ) Tj ET
-BT 0.13 0.15 0.18 rg /Fb 9 Tf 1 0 0 1 179.55 322.67 Tm (Youngsun Jeon) Tj ET
-BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 247.06 322.67 Tm (*, Hyeonsu Heo, Jaekyung Kim, Gyeongtae Kim, Shiqi Hu, Minse Jeong,) Tj ET
-BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 78 310.67 Tm (Cherry Park, Seokhol Lee, Le Dai, Mu Qiao, Qi Zheng, Zheng Zhu, Zhaogang Dong, Chunying Guan, Jinhui Shi and) Tj ET
-BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 78 298.67 Tm (Junsuk Rho) Tj ET
-BT 0.13 0.15 0.18 rg /Fi 9 Tf 1 0 0 1 78 286.67 Tm (Laser and Photonics Reviews) Tj ET
-BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 196.55 286.67 Tm (, Vol. 20, e71877 \(2026\)) Tj ET
-BT 0.6 0.27 0.17 rg /Fr 8.5 Tf 1 0 0 1 293.11 286.67 Tm ( [IF: 9.7] \(JCR top 10%\)) Tj ET
-BT 0.36 0.4 0.46 rg /Fr 8.5 Tf 1 0 0 1 78 275.11 Tm (DOI ) Tj ET
-BT 0.03 0.37 0.65 rg /Fr 8.5 Tf 1 0 0 1 95.48 275.11 Tm (10.1002/lpor.71877) Tj ET
-BT 0.36 0.4 0.46 rg /Fr 9 Tf 1 0 0 1 58.49 256.23 Tm (19.) Tj ET
-BT 0.13 0.15 0.18 rg /Fb 9.5 Tf 1 0 0 1 78 256.23 Tm (Monolithically 3D-printed spectral-spatial meta-authenticators) Tj ET
-BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 78 243.97 Tm (Cherry Park*, Shiqi Hu*, ) Tj ET
-BT 0.13 0.15 0.18 rg /Fb 9 Tf 1 0 0 1 177.03 243.97 Tm (Youngsun Jeon) Tj ET
-BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 244.54 243.97 Tm ( and Junsuk Rho) Tj ET
-BT 0.13 0.15 0.18 rg /Fi 9 Tf 1 0 0 1 78 231.97 Tm (Advanced Materials) Tj ET
-BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 157.03 231.97 Tm (, Vol. 38, No. 69, e75493 \(2026\)) Tj ET
-BT 0.6 0.27 0.17 rg /Fr 8.5 Tf 1 0 0 1 285.11 231.97 Tm ( [IF: 29.1] \(JCR top 3%\)) Tj ET
-BT 0.36 0.4 0.46 rg /Fr 8.5 Tf 1 0 0 1 78 220.41 Tm (DOI ) Tj ET
-BT 0.03 0.37 0.65 rg /Fr 8.5 Tf 1 0 0 1 95.48 220.41 Tm (10.1002/adma.75493) Tj ET
-BT 0.36 0.4 0.46 rg /Fr 9 Tf 1 0 0 1 58.49 201.53 Tm (18.) Tj ET
-BT 0.13 0.15 0.18 rg /Fb 9.5 Tf 1 0 0 1 78 201.53 Tm (Reflection-assisted discrete achromatic diffraction) Tj ET
-BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 78 189.27 Tm (Seokwoo Kim*, Kyungtae Kim*, ) Tj ET
-BT 0.13 0.15 0.18 rg /Fb 9 Tf 1 0 0 1 206.05 189.27 Tm (Youngsun Jeon) Tj ET
-BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 273.56 189.27 Tm (*, Heechang Yun*, Minseok Choi, Dohyun Kang, Chanbeom Jeon,) Tj ET
-BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 78 177.27 Tm (Yejin Park, Geumseong Lee and Junsuk Rho) Tj ET
-BT 0.13 0.15 0.18 rg /Fi 9 Tf 1 0 0 1 78 165.27 Tm (Physical Review Letters) Tj ET
-BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 173.53 165.27 Tm (, Vol. 137, No. 17, 176903 \(2026\)) Tj ET
-BT 0.6 0.27 0.17 rg /Fr 8.5 Tf 1 0 0 1 306.61 165.27 Tm ( [IF: 9.4] \(JCR top 10%\)) Tj ET
-BT 0.36 0.4 0.46 rg /Fr 8.5 Tf 1 0 0 1 78 153.71 Tm (DOI ) Tj ET
-BT 0.03 0.37 0.65 rg /Fr 8.5 Tf 1 0 0 1 95.48 153.71 Tm (10.1103/3ss4-c6dw) Tj ET
-BT 0.36 0.4 0.46 rg /Fr 9 Tf 1 0 0 1 58.49 134.83 Tm (17.) Tj ET
-BT 0.13 0.15 0.18 rg /Fb 9.5 Tf 1 0 0 1 78 134.83 Tm (Enantiomeric and protein structural sensing via high-Q all-dielectric metasurfaces) Tj ET
-BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 78 122.57 Tm (Tianxu Jia*, Xiaotong Li*, ) Tj ET
-BT 0.13 0.15 0.18 rg /Fb 9 Tf 1 0 0 1 181.05 122.57 Tm (Youngsun Jeon) Tj ET
-BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 248.56 122.57 Tm (*, Yang Jin, Zirun Wang, Ruohu Zhang, Zhigang Li, Chenlu He, Li Zhu,) Tj ET
-BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 78 110.57 Tm (Shenfei Zong, Binfeng Yun, Bingjue Li, Hongyoon Kim, Heechang Yun, Sebin Jeong, Eunseo Cho, Xiaodong Cai,) Tj ET
-BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 78 98.57 Tm (Yuchuan Shao, Guanghao Rui, Qiwen Zhan and Junsuk Rho) Tj ET
-BT 0.13 0.15 0.18 rg /Fi 9 Tf 1 0 0 1 78 86.57 Tm (Advanced Photonics) Tj ET
-BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 160.04 86.57 Tm (, Vol. 8, No. 5, 056004 \(2026\)) Tj ET
-BT 0.6 0.27 0.17 rg /Fr 8.5 Tf 1 0 0 1 278.12 86.57 Tm ( [IF: 19.5] \(JCR top 5%\)) Tj ET
-BT 0.36 0.4 0.46 rg /Fr 8.5 Tf 1 0 0 1 78 75.01 Tm (DOI ) Tj ET
-BT 0.03 0.37 0.65 rg /Fr 8.5 Tf 1 0 0 1 95.48 75.01 Tm (10.1117/1.AP.8.5.056004) Tj ET
+BT 0.13 0.15 0.18 rg /Fb 9.5 Tf 1 0 0 1 54 780.53 Tm (Analysis) Tj ET
+BT 0.13 0.15 0.18 rg /Fr 9.5 Tf 1 0 0 1 164.41 780.53 Tm (Structural and optical characterization of fabricated nanostructures, covering surface) Tj ET
+BT 0.13 0.15 0.18 rg /Fr 9.5 Tf 1 0 0 1 164.41 767.13 Tm (morphology, thin-film properties and spectral response) Tj ET
+BT 0.36 0.4 0.46 rg /Fb 9 Tf 1 0 0 1 164.41 750.27 Tm (Tools) Tj ET
+BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 166.26 737.67 Tm (\225) Tj ET
+BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 174.41 737.67 Tm (Scanning electron microscopy \(Regulus 8100, Hitachi\)) Tj ET
+BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 166.26 725.07 Tm (\225) Tj ET
+BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 174.41 725.07 Tm (Atomic force microscopy \(XE7, Park Systems\)) Tj ET
+BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 166.26 712.47 Tm (\225) Tj ET
+BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 174.41 712.47 Tm (Optical microscopy \(MX63, Olympus\)) Tj ET
+BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 166.26 699.87 Tm (\225) Tj ET
+BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 174.41 699.87 Tm (Spectroscopic ellipsometry \(M-2000D, J.A. Woollam\)) Tj ET
+BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 166.26 687.27 Tm (\225) Tj ET
+BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 174.41 687.27 Tm (Fourier-transform infrared spectroscopy \(VERTEX 70, Bruker\)) Tj ET
+BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 166.26 674.67 Tm (\225) Tj ET
+BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 174.41 674.67 Tm (Spectrometer \(iHR 320, HORIBA\)) Tj ET
+BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 166.26 662.07 Tm (\225) Tj ET
+BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 174.41 662.07 Tm (Supercontinuum laser \(SuperK FIANIUM FIU-15, NKT Photonics\)) Tj ET
+BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 166.26 649.47 Tm (\225) Tj ET
+BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 174.41 649.47 Tm (Contact angle analyzer \(SmartDrop, FEMTOBIOMED\)) Tj ET
+BT 0.07 0.38 0.64 rg /Fb 11.5 Tf 1 0 0 1 54 617.69 Tm (Publications) Tj ET
+q 0.82 0.85 0.89 RG .7 w 54 612.19 m 541.28 612.19 l S Q
+BT 0.36 0.4 0.46 rg /Fr 8.5 Tf 1 0 0 1 54 596.51 Tm (* Equal first authorship. Journal metrics follow the ) Tj ET
+BT 0.03 0.37 0.65 rg /Fr 8.5 Tf 1 0 0 1 242.49 596.51 Tm (POSTECH lab listing) Tj ET
+BT 0.36 0.4 0.46 rg /Fr 8.5 Tf 1 0 0 1 321.37 596.51 Tm (. JCR percentages indicate top thresholds by subject) Tj ET
+BT 0.36 0.4 0.46 rg /Fr 8.5 Tf 1 0 0 1 54 584.91 Tm (category.) Tj ET
+BT 0.36 0.4 0.46 rg /Fb 9.5 Tf 1 0 0 1 54 566.49 Tm (In press) Tj ET
+BT 0.36 0.4 0.46 rg /Fr 9 Tf 1 0 0 1 58.49 549.43 Tm (23.) Tj ET
+BT 0.13 0.15 0.18 rg /Fb 9.5 Tf 1 0 0 1 78 549.43 Tm (Polarization-decoupled metalens for imaging and Shack-Hartmann wavefront sensing) Tj ET
+BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 78 537.17 Tm (Le Dai*, Xiaotong Li*, ) Tj ET
+BT 0.13 0.15 0.18 rg /Fb 9 Tf 1 0 0 1 166.05 537.17 Tm (Youngsun Jeon) Tj ET
+BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 233.56 537.17 Tm (*, Shiqi Hu, Junwoo Yeom, Harit Keawmuang and Junsuk Rho) Tj ET
+BT 0.13 0.15 0.18 rg /Fi 9 Tf 1 0 0 1 78 525.17 Tm (Advanced Functional Materials) Tj ET
+BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 201.05 525.17 Tm ( \(In press\)) Tj ET
+BT 0.6 0.27 0.17 rg /Fr 8.5 Tf 1 0 0 1 241.56 525.17 Tm ( [IF: 19.9] \(JCR top 5%\)) Tj ET
+BT 0.36 0.4 0.46 rg /Fr 8.5 Tf 1 0 0 1 78 513.61 Tm (Lab listing \267 Publisher link pending) Tj ET
+BT 0.36 0.4 0.46 rg /Fb 9.5 Tf 1 0 0 1 54 490.79 Tm (2026) Tj ET
+BT 0.36 0.4 0.46 rg /Fr 9 Tf 1 0 0 1 58.49 473.73 Tm (22.) Tj ET
+BT 0.13 0.15 0.18 rg /Fb 9.5 Tf 1 0 0 1 78 473.73 Tm (Single-shot four-dimensional light-field imaging with a monolithic broadband achromatic metalens) Tj ET
+BT 0.13 0.15 0.18 rg /Fb 9.5 Tf 1 0 0 1 78 460.93 Tm (array) Tj ET
+BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 78 448.67 Tm (Cherry Park*, ) Tj ET
+BT 0.13 0.15 0.18 rg /Fb 9 Tf 1 0 0 1 134.51 448.67 Tm (Youngsun Jeon) Tj ET
+BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 202.02 448.67 Tm (*, Eunsue Choi, Seung-Hwan Baek and Junsuk Rho) Tj ET
+BT 0.13 0.15 0.18 rg /Fi 9 Tf 1 0 0 1 78 436.67 Tm (Nature Nanotechnology) Tj ET
+BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 172.55 436.67 Tm (, Vol. 22 \(2027\)) Tj ET
+BT 0.36 0.4 0.46 rg /Fr 8.5 Tf 1 0 0 1 234.08 436.67 Tm ( \267 Online 2026 \267 Volume per POSTECH listing) Tj ET
+BT 0.6 0.27 0.17 rg /Fr 8.5 Tf 1 0 0 1 405.09 436.67 Tm ( [IF: 37.5] \(JCR top 1%\)) Tj ET
+BT 0.36 0.4 0.46 rg /Fr 8.5 Tf 1 0 0 1 78 425.11 Tm (DOI ) Tj ET
+BT 0.03 0.37 0.65 rg /Fr 8.5 Tf 1 0 0 1 95.48 425.11 Tm (10.1038/s41565-026-02346-3) Tj ET
+BT 0.36 0.4 0.46 rg /Fr 9 Tf 1 0 0 1 58.49 406.23 Tm (21.) Tj ET
+BT 0.13 0.15 0.18 rg /Fb 9.5 Tf 1 0 0 1 78 406.23 Tm (Nano-negative-template manufacturing for scalable hybrid meta-optical systems) Tj ET
+BT 0.13 0.15 0.18 rg /Fb 9 Tf 1 0 0 1 78 393.97 Tm (Youngsun Jeon) Tj ET
+BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 145.51 393.97 Tm (*, Cherry Park*, Junhwa Seong*, Dohyun Kang, Seokwoo Kim and Junsuk Rho) Tj ET
+BT 0.13 0.15 0.18 rg /Fi 9 Tf 1 0 0 1 78 381.97 Tm (Advanced Science) Tj ET
+BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 152.54 381.97 Tm (, Vol. 14, e79144 \(2027\)) Tj ET
+BT 0.36 0.4 0.46 rg /Fr 8.5 Tf 1 0 0 1 249.1 381.97 Tm ( \267 Online 2026 \267 Volume per POSTECH listing) Tj ET
+BT 0.6 0.27 0.17 rg /Fr 8.5 Tf 1 0 0 1 420.11 381.97 Tm ( [IF: 14.1] \(JCR top 10%\)) Tj ET
+BT 0.36 0.4 0.46 rg /Fr 8.5 Tf 1 0 0 1 78 370.41 Tm (DOI ) Tj ET
+BT 0.03 0.37 0.65 rg /Fr 8.5 Tf 1 0 0 1 95.48 370.41 Tm (10.1002/advs.79144) Tj ET
+BT 0.36 0.4 0.46 rg /Fr 9 Tf 1 0 0 1 58.49 351.53 Tm (20.) Tj ET
+BT 0.13 0.15 0.18 rg /Fb 9.5 Tf 1 0 0 1 78 351.53 Tm (Compact single-shot incoherent edge detection with a polarization-multiplexed metalens) Tj ET
+BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 78 339.27 Tm (Weiyan Li*, Xiaotong Li*, ) Tj ET
+BT 0.13 0.15 0.18 rg /Fb 9 Tf 1 0 0 1 179.55 339.27 Tm (Youngsun Jeon) Tj ET
+BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 247.06 339.27 Tm (*, Hyeonsu Heo, Jaekyung Kim, Gyeongtae Kim, Shiqi Hu, Minse Jeong,) Tj ET
+BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 78 327.27 Tm (Cherry Park, Seokhol Lee, Le Dai, Mu Qiao, Qi Zheng, Zheng Zhu, Zhaogang Dong, Chunying Guan, Jinhui Shi and) Tj ET
+BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 78 315.27 Tm (Junsuk Rho) Tj ET
+BT 0.13 0.15 0.18 rg /Fi 9 Tf 1 0 0 1 78 303.27 Tm (Laser and Photonics Reviews) Tj ET
+BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 196.55 303.27 Tm (, Vol. 20, e71877 \(2026\)) Tj ET
+BT 0.6 0.27 0.17 rg /Fr 8.5 Tf 1 0 0 1 293.11 303.27 Tm ( [IF: 9.7] \(JCR top 10%\)) Tj ET
+BT 0.36 0.4 0.46 rg /Fr 8.5 Tf 1 0 0 1 78 291.71 Tm (DOI ) Tj ET
+BT 0.03 0.37 0.65 rg /Fr 8.5 Tf 1 0 0 1 95.48 291.71 Tm (10.1002/lpor.71877) Tj ET
+BT 0.36 0.4 0.46 rg /Fr 9 Tf 1 0 0 1 58.49 272.83 Tm (19.) Tj ET
+BT 0.13 0.15 0.18 rg /Fb 9.5 Tf 1 0 0 1 78 272.83 Tm (Monolithically 3D-printed spectral-spatial meta-authenticators) Tj ET
+BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 78 260.57 Tm (Cherry Park*, Shiqi Hu*, ) Tj ET
+BT 0.13 0.15 0.18 rg /Fb 9 Tf 1 0 0 1 177.03 260.57 Tm (Youngsun Jeon) Tj ET
+BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 244.54 260.57 Tm ( and Junsuk Rho) Tj ET
+BT 0.13 0.15 0.18 rg /Fi 9 Tf 1 0 0 1 78 248.57 Tm (Advanced Materials) Tj ET
+BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 157.03 248.57 Tm (, Vol. 38, No. 69, e75493 \(2026\)) Tj ET
+BT 0.6 0.27 0.17 rg /Fr 8.5 Tf 1 0 0 1 285.11 248.57 Tm ( [IF: 29.1] \(JCR top 3%\)) Tj ET
+BT 0.36 0.4 0.46 rg /Fr 8.5 Tf 1 0 0 1 78 237.01 Tm (DOI ) Tj ET
+BT 0.03 0.37 0.65 rg /Fr 8.5 Tf 1 0 0 1 95.48 237.01 Tm (10.1002/adma.75493) Tj ET
+BT 0.36 0.4 0.46 rg /Fr 9 Tf 1 0 0 1 58.49 218.13 Tm (18.) Tj ET
+BT 0.13 0.15 0.18 rg /Fb 9.5 Tf 1 0 0 1 78 218.13 Tm (Reflection-assisted discrete achromatic diffraction) Tj ET
+BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 78 205.87 Tm (Seokwoo Kim*, Kyungtae Kim*, ) Tj ET
+BT 0.13 0.15 0.18 rg /Fb 9 Tf 1 0 0 1 206.05 205.87 Tm (Youngsun Jeon) Tj ET
+BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 273.56 205.87 Tm (*, Heechang Yun*, Minseok Choi, Dohyun Kang, Chanbeom Jeon,) Tj ET
+BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 78 193.87 Tm (Yejin Park, Geumseong Lee and Junsuk Rho) Tj ET
+BT 0.13 0.15 0.18 rg /Fi 9 Tf 1 0 0 1 78 181.87 Tm (Physical Review Letters) Tj ET
+BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 173.53 181.87 Tm (, Vol. 137, No. 17, 176903 \(2026\)) Tj ET
+BT 0.6 0.27 0.17 rg /Fr 8.5 Tf 1 0 0 1 306.61 181.87 Tm ( [IF: 9.4] \(JCR top 10%\)) Tj ET
+BT 0.36 0.4 0.46 rg /Fr 8.5 Tf 1 0 0 1 78 170.31 Tm (DOI ) Tj ET
+BT 0.03 0.37 0.65 rg /Fr 8.5 Tf 1 0 0 1 95.48 170.31 Tm (10.1103/3ss4-c6dw) Tj ET
+BT 0.36 0.4 0.46 rg /Fr 9 Tf 1 0 0 1 58.49 151.43 Tm (17.) Tj ET
+BT 0.13 0.15 0.18 rg /Fb 9.5 Tf 1 0 0 1 78 151.43 Tm (Enantiomeric and protein structural sensing via high-Q all-dielectric metasurfaces) Tj ET
+BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 78 139.17 Tm (Tianxu Jia*, Xiaotong Li*, ) Tj ET
+BT 0.13 0.15 0.18 rg /Fb 9 Tf 1 0 0 1 181.05 139.17 Tm (Youngsun Jeon) Tj ET
+BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 248.56 139.17 Tm (*, Yang Jin, Zirun Wang, Ruohu Zhang, Zhigang Li, Chenlu He, Li Zhu,) Tj ET
+BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 78 127.17 Tm (Shenfei Zong, Binfeng Yun, Bingjue Li, Hongyoon Kim, Heechang Yun, Sebin Jeong, Eunseo Cho, Xiaodong Cai,) Tj ET
+BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 78 115.17 Tm (Yuchuan Shao, Guanghao Rui, Qiwen Zhan and Junsuk Rho) Tj ET
+BT 0.13 0.15 0.18 rg /Fi 9 Tf 1 0 0 1 78 103.17 Tm (Advanced Photonics) Tj ET
+BT 0.13 0.15 0.18 rg /Fr 9 Tf 1 0 0 1 160.04 103.17 Tm (, Vol. 8, No. 5, 056004 \(2026\)) Tj ET
+BT 0.6 0.27 0.17 rg /Fr 8.5 Tf 1 0 0 1 278.12 103.17 Tm ( [IF: 19.5] \(JCR top 5%\)) Tj ET
+BT 0.36 0.4 0.46 rg /Fr 8.5 Tf 1 0 0 1 78 91.61 Tm (DOI ) Tj ET
+BT 0.03 0.37 0.65 rg /Fr 8.5 Tf 1 0 0 1 95.48 91.61 Tm (10.1117/1.AP.8.5.056004) Tj ET
 BT 0.36 0.4 0.46 rg /Fr 8 Tf 1 0 0 1 54 36 Tm (Youngsun Jeon \267 Curriculum Vitae \267 Updated December 2026) Tj ET
 BT 0.36 0.4 0.46 rg /Fr 8 Tf 1 0 0 1 525.71 36 Tm (2 / 5) Tj ET
 endstream
 endobj
 13 0 obj
-<</Type/Annot/Subtype/Link/Rect[242.49 577.78 321.37 586.71]/Border[0 0 0]/A<</S/URI/URI(https://photonics.postech.ac.kr/publications)>>>>
+<</Type/Annot/Subtype/Link/Rect[242.49 594.38 321.37 603.31]/Border[0 0 0]/A<</S/URI/URI(https://photonics.postech.ac.kr/publications)>>>>
 endobj
 14 0 obj
-<</Type/Annot/Subtype/Link/Rect[78 530.45 464.42 540.43]/Border[0 0 0]/A<</S/URI/URI(https://photonics.postech.ac.kr/publications)>>>>
+<</Type/Annot/Subtype/Link/Rect[78 547.05 464.42 557.03]/Border[0 0 0]/A<</S/URI/URI(https://photonics.postech.ac.kr/publications)>>>>
 endobj
 15 0 obj
-<</Type/Annot/Subtype/Link/Rect[78 454.75 523 464.73]/Border[0 0 0]/A<</S/URI/URI(https://doi.org/10.1038/s41565-026-02346-3)>>>>
+<</Type/Annot/Subtype/Link/Rect[78 471.35 523 481.33]/Border[0 0 0]/A<</S/URI/URI(https://doi.org/10.1038/s41565-026-02346-3)>>>>
 endobj
 16 0 obj
-<</Type/Annot/Subtype/Link/Rect[78 441.95 101.24 451.93]/Border[0 0 0]/A<</S/URI/URI(https://doi.org/10.1038/s41565-026-02346-3)>>>>
+<</Type/Annot/Subtype/Link/Rect[78 458.55 101.24 468.53]/Border[0 0 0]/A<</S/URI/URI(https://doi.org/10.1038/s41565-026-02346-3)>>>>
 endobj
 17 0 obj
-<</Type/Annot/Subtype/Link/Rect[95.48 406.38 207.46 415.31]/Border[0 0 0]/A<</S/URI/URI(https://doi.org/10.1038/s41565-026-02346-3)>>>>
+<</Type/Annot/Subtype/Link/Rect[95.48 422.98 207.46 431.91]/Border[0 0 0]/A<</S/URI/URI(https://doi.org/10.1038/s41565-026-02346-3)>>>>
 endobj
 18 0 obj
-<</Type/Annot/Subtype/Link/Rect[78 387.25 440.67 397.23]/Border[0 0 0]/A<</S/URI/URI(https://doi.org/10.1002/advs.79144)>>>>
+<</Type/Annot/Subtype/Link/Rect[78 403.85 440.67 413.83]/Border[0 0 0]/A<</S/URI/URI(https://doi.org/10.1002/advs.79144)>>>>
 endobj
 19 0 obj
-<</Type/Annot/Subtype/Link/Rect[95.48 351.68 172.5 360.61]/Border[0 0 0]/A<</S/URI/URI(https://doi.org/10.1002/advs.79144)>>>>
+<</Type/Annot/Subtype/Link/Rect[95.48 368.28 172.5 377.21]/Border[0 0 0]/A<</S/URI/URI(https://doi.org/10.1002/advs.79144)>>>>
 endobj
 20 0 obj
-<</Type/Annot/Subtype/Link/Rect[78 332.55 478.14 342.53]/Border[0 0 0]/A<</S/URI/URI(https://doi.org/10.1002/lpor.71877)>>>>
+<</Type/Annot/Subtype/Link/Rect[78 349.15 478.14 359.13]/Border[0 0 0]/A<</S/URI/URI(https://doi.org/10.1002/lpor.71877)>>>>
 endobj
 21 0 obj
-<</Type/Annot/Subtype/Link/Rect[95.48 272.98 168.72 281.91]/Border[0 0 0]/A<</S/URI/URI(https://doi.org/10.1002/lpor.71877)>>>>
+<</Type/Annot/Subtype/Link/Rect[95.48 289.58 168.72 298.51]/Border[0 0 0]/A<</S/URI/URI(https://doi.org/10.1002/lpor.71877)>>>>
 endobj
 22 0 obj
-<</Type/Annot/Subtype/Link/Rect[78 253.85 357.25 263.83]/Border[0 0 0]/A<</S/URI/URI(https://doi.org/10.1002/adma.75493)>>>>
+<</Type/Annot/Subtype/Link/Rect[78 270.45 357.25 280.43]/Border[0 0 0]/A<</S/URI/URI(https://doi.org/10.1002/adma.75493)>>>>
 endobj
 23 0 obj
-<</Type/Annot/Subtype/Link/Rect[95.48 218.28 175.81 227.21]/Border[0 0 0]/A<</S/URI/URI(https://doi.org/10.1002/adma.75493)>>>>
+<</Type/Annot/Subtype/Link/Rect[95.48 234.88 175.81 243.81]/Border[0 0 0]/A<</S/URI/URI(https://doi.org/10.1002/adma.75493)>>>>
 endobj
 24 0 obj
-<</Type/Annot/Subtype/Link/Rect[78 199.15 306.59 209.13]/Border[0 0 0]/A<</S/URI/URI(https://doi.org/10.1103/3ss4-c6dw)>>>>
+<</Type/Annot/Subtype/Link/Rect[78 215.75 306.59 225.73]/Border[0 0 0]/A<</S/URI/URI(https://doi.org/10.1103/3ss4-c6dw)>>>>
 endobj
 25 0 obj
-<</Type/Annot/Subtype/Link/Rect[95.48 151.58 169.18 160.51]/Border[0 0 0]/A<</S/URI/URI(https://doi.org/10.1103/3ss4-c6dw)>>>>
+<</Type/Annot/Subtype/Link/Rect[95.48 168.18 169.18 177.11]/Border[0 0 0]/A<</S/URI/URI(https://doi.org/10.1103/3ss4-c6dw)>>>>
 endobj
 26 0 obj
-<</Type/Annot/Subtype/Link/Rect[78 132.45 448.61 142.43]/Border[0 0 0]/A<</S/URI/URI(https://doi.org/10.1117/1.AP.8.5.056004)>>>>
+<</Type/Annot/Subtype/Link/Rect[78 149.05 448.61 159.03]/Border[0 0 0]/A<</S/URI/URI(https://doi.org/10.1117/1.AP.8.5.056004)>>>>
 endobj
 27 0 obj
-<</Type/Annot/Subtype/Link/Rect[95.48 72.88 191.88 81.81]/Border[0 0 0]/A<</S/URI/URI(https://doi.org/10.1117/1.AP.8.5.056004)>>>>
+<</Type/Annot/Subtype/Link/Rect[95.48 89.48 191.88 98.41]/Border[0 0 0]/A<</S/URI/URI(https://doi.org/10.1117/1.AP.8.5.056004)>>>>
 endobj
 28 0 obj
 <</Type/Page/Parent 2 0 R/MediaBox[0 0 595.28 841.89]/Resources <</Font<</Fr 3 0 R/Fb 4 0 R/Fi 5 0 R>>>>/Contents 12 0 R/Annots[13 0 R 14 0 R 15 0 R 16 0 R 17 0 R 18 0 R 19 0 R 20 0 R 21 0 R 22 0 R 23 0 R 24 0 R 25 0 R 26 0 R 27 0 R]>>
@@ -730,7 +729,7 @@ endobj
 <</Type/Page/Parent 2 0 R/MediaBox[0 0 595.28 841.89]/Resources <</Font<</Fr 3 0 R/Fb 4 0 R/Fi 5 0 R>>>>/Contents 77 0 R/Annots[78 0 R 79 0 R 80 0 R 81 0 R]>>
 endobj
 83 0 obj
-<</Title<feff0059006f0075006e006700730075006e0020004a0065006f006e0020201300200043007500720072006900630075006c0075006d002000560069007400610065>/Author(Youngsun Jeon)/Creator(CV Editor)/CreationDate(D:20261218041741Z)>>
+<</Title<feff0059006f0075006e006700730075006e0020004a0065006f006e0020201300200043007500720072006900630075006c0075006d002000560069007400610065>/Author(Youngsun Jeon)/Creator(CV Editor)/CreationDate(D:20261218042647Z)>>
 endobj
 xref
 0 84
@@ -741,85 +740,85 @@ xref
 0000000280 00000 n 
 0000000373 00000 n 
 0000000469 00000 n 
-0000008023 00000 n 
-0000008159 00000 n 
-0000008329 00000 n 
-0000008506 00000 n 
-0000008648 00000 n 
-0000008819 00000 n 
-0000018766 00000 n 
-0000018921 00000 n 
-0000019072 00000 n 
-0000019218 00000 n 
-0000019367 00000 n 
-0000019519 00000 n 
-0000019660 00000 n 
-0000019803 00000 n 
-0000019944 00000 n 
-0000020088 00000 n 
-0000020229 00000 n 
-0000020373 00000 n 
-0000020513 00000 n 
-0000020656 00000 n 
-0000020802 00000 n 
-0000020949 00000 n 
-0000021201 00000 n 
-0000031655 00000 n 
-0000031804 00000 n 
-0000031953 00000 n 
-0000032105 00000 n 
-0000032254 00000 n 
-0000032403 00000 n 
-0000032555 00000 n 
-0000032704 00000 n 
-0000032856 00000 n 
-0000033003 00000 n 
-0000033153 00000 n 
-0000033302 00000 n 
-0000033451 00000 n 
-0000033603 00000 n 
-0000033748 00000 n 
-0000033893 00000 n 
-0000034041 00000 n 
-0000034187 00000 n 
-0000034333 00000 n 
-0000034482 00000 n 
-0000034626 00000 n 
-0000034774 00000 n 
-0000034921 00000 n 
-0000035071 00000 n 
-0000035222 00000 n 
-0000035373 00000 n 
-0000035525 00000 n 
-0000035854 00000 n 
-0000045345 00000 n 
-0000045490 00000 n 
-0000045638 00000 n 
-0000045783 00000 n 
-0000045928 00000 n 
-0000046076 00000 n 
-0000046225 00000 n 
-0000046377 00000 n 
-0000046523 00000 n 
-0000046672 00000 n 
-0000046817 00000 n 
-0000046962 00000 n 
-0000047110 00000 n 
-0000047259 00000 n 
-0000047408 00000 n 
-0000047560 00000 n 
-0000047770 00000 n 
-0000047980 00000 n 
-0000048190 00000 n 
-0000048463 00000 n 
-0000055835 00000 n 
-0000056004 00000 n 
-0000056173 00000 n 
-0000056330 00000 n 
-0000056487 00000 n 
-0000056662 00000 n 
+0000008057 00000 n 
+0000008193 00000 n 
+0000008363 00000 n 
+0000008540 00000 n 
+0000008682 00000 n 
+0000008853 00000 n 
+0000018634 00000 n 
+0000018789 00000 n 
+0000018940 00000 n 
+0000019086 00000 n 
+0000019235 00000 n 
+0000019387 00000 n 
+0000019528 00000 n 
+0000019671 00000 n 
+0000019812 00000 n 
+0000019956 00000 n 
+0000020097 00000 n 
+0000020241 00000 n 
+0000020381 00000 n 
+0000020524 00000 n 
+0000020670 00000 n 
+0000020817 00000 n 
+0000021069 00000 n 
+0000031523 00000 n 
+0000031672 00000 n 
+0000031821 00000 n 
+0000031973 00000 n 
+0000032122 00000 n 
+0000032271 00000 n 
+0000032423 00000 n 
+0000032572 00000 n 
+0000032724 00000 n 
+0000032871 00000 n 
+0000033021 00000 n 
+0000033170 00000 n 
+0000033319 00000 n 
+0000033471 00000 n 
+0000033616 00000 n 
+0000033761 00000 n 
+0000033909 00000 n 
+0000034055 00000 n 
+0000034201 00000 n 
+0000034350 00000 n 
+0000034494 00000 n 
+0000034642 00000 n 
+0000034789 00000 n 
+0000034939 00000 n 
+0000035090 00000 n 
+0000035241 00000 n 
+0000035393 00000 n 
+0000035722 00000 n 
+0000045213 00000 n 
+0000045358 00000 n 
+0000045506 00000 n 
+0000045651 00000 n 
+0000045796 00000 n 
+0000045944 00000 n 
+0000046093 00000 n 
+0000046245 00000 n 
+0000046391 00000 n 
+0000046540 00000 n 
+0000046685 00000 n 
+0000046830 00000 n 
+0000046978 00000 n 
+0000047127 00000 n 
+0000047276 00000 n 
+0000047428 00000 n 
+0000047638 00000 n 
+0000047848 00000 n 
+0000048058 00000 n 
+0000048331 00000 n 
+0000055703 00000 n 
+0000055872 00000 n 
+0000056041 00000 n 
+0000056198 00000 n 
+0000056355 00000 n 
+0000056530 00000 n 
 trailer
 <</Size 84/Root 1 0 R/Info 83 0 R>>
 startxref
-56896
+56764
 %%EOF
